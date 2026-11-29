@@ -4603,7 +4603,6 @@ arch g_worm
 name Purple Worm
 x 14
 y 9
-carrying 100
 arch key2
 name Acid Key
 slaying Acid_Key
@@ -8796,7 +8795,6 @@ hp 30000
 exp 200000
 x 27
 y 14
-carrying 100
 randomitems none
 arch key2
 name Steel Key
@@ -10891,7 +10889,6 @@ exp 300000
 x 33
 y 30
 level 30
-carrying 600
 arch amulet_lifesave
 name Amulet of Yendor
 slaying Amulet of Yendor
@@ -14453,7 +14450,6 @@ end
 arch demon_lord
 x 44
 y 35
-carrying 100
 arch key2
 name Wizard Key
 slaying The_Wiz
