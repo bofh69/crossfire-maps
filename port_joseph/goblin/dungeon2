@@ -1405,7 +1405,6 @@ endmsg
 hp 100
 x 12
 y 5
-carrying 100
 unaggressive 1
 arch key2
 name an iron key
@@ -2134,7 +2133,6 @@ end
 arch goblin
 x 18
 y 13
-carrying 500
 arch torch_1
 end
 end
