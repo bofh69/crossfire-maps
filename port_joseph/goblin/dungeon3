@@ -9,7 +9,7 @@ enter_x 13
 enter_y 12
 msg
 Created:  1994-09-03 Larry Langley
-Modified: 2026-12-02 Rick Tanner
+Modified: 2026-12-04 Rick Tanner
 endmsg
 reset_group portjoseph_goblin-island
 end
@@ -3226,7 +3226,6 @@ end
 arch pouch
 x 20
 y 17
-carrying 1021
 arch goldcoin
 nrof 29
 end
