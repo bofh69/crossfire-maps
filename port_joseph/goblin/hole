@@ -9,7 +9,7 @@ enter_x 8
 enter_y 7
 msg
 Created:  1994-07-22 Larry Langley
-Modified: 2026-12-06 Rick Tanner
+Modified: 2026-12-07 Rick Tanner
 endmsg
 reset_group portjoseph_goblin-island
 end
@@ -542,7 +542,6 @@ end
 arch kobold
 x 4
 y 11
-carrying 500
 arch torch_1
 end
 end
@@ -876,7 +875,6 @@ end
 arch kobold
 x 7
 y 12
-carrying 500
 arch torch_1
 end
 end
@@ -1225,7 +1223,6 @@ end
 arch orc
 x 10
 y 13
-carrying 500
 arch torch_1
 end
 end
@@ -1524,7 +1521,6 @@ end
 arch goblin
 x 13
 y 6
-carrying 500
 arch torch_1
 end
 end
