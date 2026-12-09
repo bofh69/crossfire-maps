@@ -8,7 +8,7 @@ enter_x 6
 enter_y 12
 msg
 Created:  1994-07-22 Larry Langley
-Modified: 2026-12-07 Rick Tanner
+Modified: 2026-12-09 Rick Tanner
 endmsg
 reset_group portjoseph_goblin-island
 end
@@ -1116,7 +1116,6 @@ end
 arch chest
 x 12
 y 5
-carrying 3000
 arch scroll
 msg
 On my explorations of Goblin Isle I have discovered this:
