@@ -1113,7 +1113,6 @@ end
 arch gnoll
 x 10
 y 14
-carrying 3000
 arch scroll
 msg
 And the third word of power is:
