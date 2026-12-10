@@ -14042,3 +14042,11 @@ arch bwall_0
 x 47
 y 39
 end
+arch sign
+name Warning
+msg
+My new sign
+endmsg
+x 2
+y 15
+end
