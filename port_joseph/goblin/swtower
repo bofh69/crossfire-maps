@@ -1168,7 +1168,6 @@ end
 arch sack
 x 11
 y 10
-carrying 4040
 arch ruby
 end
 arch random_spells
