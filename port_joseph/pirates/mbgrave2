@@ -918,7 +918,6 @@ end
 arch chest
 x 4
 y 27
-carrying 100
 arch key
 end
 end
