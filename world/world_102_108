@@ -9,7 +9,7 @@ enter_x 1
 enter_y 1
 msg
 Created:  2001-12-18 Mark Wedel
-Modified: 2026-09-04 Rick Tanner
+Modified: 2026-12-15 Rick Tanner
 endmsg
 outdoor 1
 tile_path_1 world_102_107
@@ -9093,7 +9093,7 @@ x 30
 y 11
 elevation 3882
 end
-arch cross_sign
+arch sign_distrance
 msg
 Welcome to Santo Dominion!
 Follow the road ahead to the following destinations:
