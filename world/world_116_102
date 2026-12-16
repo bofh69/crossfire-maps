@@ -6,7 +6,7 @@ width 50
 height 50
 msg
 Created:  2001-12-18 Mark Wedel
-Modified: 2026-11-20 Rick Tanner
+Modified: 2026-12-15 Rick Tanner
 endmsg
 outdoor 1
 tile_path_1 world_116_101
@@ -7805,7 +7805,7 @@ x 26
 y 46
 elevation 985
 end
-arch sign
+arch sign_distrance
 msg
 Welcome to The Sultanate of Darcap!
 Follow the road ahead to the following destinations:
@@ -7819,7 +7819,6 @@ Lake Country - 2688 chains south
 endmsg
 x 26
 y 46
-elevation 985
 end
 arch woods_2
 x 26

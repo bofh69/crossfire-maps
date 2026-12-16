@@ -7,8 +7,8 @@ height 16
 enter_x 5
 enter_y 1
 msg
-Created:  1994-07-23 langley (langley@fermat.dartmouth.edu)
-Modified: 2022-07-26 Rick Tanner
+Created:  1994-07-23 Larry Langley
+Modified: 2026-12-09 Rick Tanner
 endmsg
 reset_group portjoseph_goblin-island
 end
@@ -1113,7 +1113,6 @@ end
 arch gnoll
 x 10
 y 14
-carrying 3000
 arch scroll
 msg
 And the third word of power is:

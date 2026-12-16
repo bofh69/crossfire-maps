@@ -6,7 +6,7 @@ width 50
 height 50
 msg
 Created:  2001-12-18 Mark Wedel
-Modified: 2026-09-04 Rick Tanner
+Modified: 2026-12-15 Rick Tanner
 endmsg
 outdoor 1
 tile_path_1 world_105_112
@@ -6858,7 +6858,7 @@ x 25
 y 14
 elevation 2176
 end
-arch cross_sign
+arch sign_distrance
 msg
 Welcome to the Ruins of Euthville!
 Follow the road ahead to the following destinations:

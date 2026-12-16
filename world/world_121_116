@@ -9,7 +9,7 @@ enter_x 1
 enter_y 1
 msg
 Created:  2001-12-18 Mark Wedel
-Modified: 2026-11-22 Rick Tanner
+Modified: 2026-12-15 Rick Tanner
 endmsg
 outdoor 1
 tile_path_1 world_121_115
@@ -9130,7 +9130,7 @@ arch cobblestones2
 x 32
 y 46
 end
-arch cross_sign
+arch sign_distrance
 msg
 Welcome to Navar City!
 
