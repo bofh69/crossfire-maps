@@ -32,7 +32,10 @@ end
 arch dungeon_floor
 y 3
 end
-arch rough_wall_3_2
+arch swall_1_4_half
+y 3
+end
+arch rough_wall_2_1_1
 y 3
 end
 arch dungeon_floor
@@ -463,7 +466,11 @@ arch dungeon_floor
 x 4
 y 3
 end
-arch rough_wall_2_2_4
+arch swall_1_3_half
+x 4
+y 3
+end
+arch roughwall_1_2
 x 4
 y 3
 end
@@ -633,7 +640,7 @@ arch dungeon_floor
 x 5
 y 10
 end
-arch rough_wall_2_2_2
+arch roughwall_1_1
 x 5
 y 10
 end
@@ -649,7 +656,7 @@ arch dungeon_floor
 x 5
 y 12
 end
-arch awall_4
+arch awall_3_4
 x 5
 y 12
 end
@@ -877,7 +884,7 @@ arch dungeon_floor
 x 7
 y 10
 end
-arch rough_wall_3_4
+arch roughwall_1_2
 x 7
 y 10
 end
@@ -893,7 +900,7 @@ arch dungeon_floor
 x 7
 y 12
 end
-arch awall_3_1
+arch awall_2_2_1
 x 7
 y 12
 end
