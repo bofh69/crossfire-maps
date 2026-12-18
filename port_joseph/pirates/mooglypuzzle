@@ -881,10 +881,6 @@ arch acid_pool
 x 7
 y 1
 end
-arch acid_sphere
-x 7
-y 1
-end
 arch dirtfloor
 x 7
 y 2
@@ -1130,6 +1126,10 @@ arch bwall_2_1_2
 x 9
 end
 arch dirtfloor
+x 9
+y 1
+end
+arch acid_sphere
 x 9
 y 1
 end
@@ -1696,6 +1696,10 @@ arch dirtfloor
 x 13
 y 9
 end
+arch skull
+x 13
+y 9
+end
 arch dirtfloor
 x 13
 y 10
@@ -1955,10 +1959,6 @@ x 15
 y 9
 end
 arch generate_skull
-x 15
-y 9
-end
-arch skull
 x 15
 y 9
 end
