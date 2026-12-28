@@ -7,8 +7,8 @@ height 19
 enter_x 16
 enter_y 6
 msg
-Created: 1994-05-17 langley (langley@fermat.dartmouth.edu)
-Modified: 2025-08-13 Rick Tanner
+Created:  1994-05-17 Larry Langley
+Modified: 2026-12-28 Rick Tanner
 endmsg
 outdoor 1
 end
@@ -859,6 +859,7 @@ x 7
 y 13
 end
 arch woman2
+random_movement 1
 name serving girl
 msg
 @match drink
@@ -868,7 +869,6 @@ Set yerself down at a table and I'll take your order.
 endmsg
 x 7
 y 13
-random_movement 1
 end
 arch woodfloor
 x 7
@@ -1794,10 +1794,10 @@ x 15
 y 8
 end
 arch northman
+random_movement 1
 x 15
 y 8
 unaggressive 1
-random_movement 1
 end
 arch woodfloor
 x 15
@@ -2006,10 +2006,10 @@ x 17
 y 6
 end
 arch ogre
+random_movement 1
 x 17
 y 6
 unaggressive 1
-random_movement 1
 end
 arch pstone_2
 x 17
