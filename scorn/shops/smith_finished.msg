@@ -69,6 +69,6 @@
   "match" : ["*"],
   "pre" : [],
   "post": [["settoken", "orderplaced", "0"]],
-  "msg" : ["Hmm, that's very strange, I seem to have misplaced your order, maybe you should ask the a dungeon master if they can find where I put it?"]
+  "msg" : ["Hmm, that's very strange, I seem to have misplaced your order, maybe you should ask a dungeon master if they can find where I put it?"]
   }
 ]}

@@ -26,12 +26,12 @@
   "match" : ["yes"],
   "pre" : [["token", "orderstatus", "buygreenmail"], ["item", "green dragon scale", "5"],["item", "money", "10000"]],
   "post": [["settoken", "orderstatus", "0"], ["settoken", "ordered", "greenmail"],["takeitem", "green dragon scale", "5"],["takeitem", "money", "10000"],["quest", "scorn/smith/customarmour","30"], ["marktime", "orderplaced"]],
-  "msg" : ["Thank you, your green dragon shield will be ready by this time tomorrow."]
+  "msg" : ["Thank you, your green dragon mail will be ready by this time tomorrow."]
   },{
   "match" : ["yes"],
   "pre" : [["token", "orderstatus", "buybluemail"], ["item", "blue dragon scale", "5"],["item", "money", "10000"]],
   "post": [["settoken", "orderstatus", "0"], ["settoken", "ordered", "bluemail"],["takeitem", "blue dragon scale", "5"],["takeitem", "money", "10000"],["quest", "scorn/smith/customarmour","30"], ["marktime", "orderplaced"]],
-  "msg" : ["Thank you, your blue dragon shield will be ready by this time tomorrow."]
+  "msg" : ["Thank you, your blue dragon mail will be ready by this time tomorrow."]
   },{
   "match" : ["yes"],
   "pre" : [["token", "orderstatus", "buyredshield"], ["item", "red dragon scale"],["item", "money", "5000"]],
@@ -139,12 +139,12 @@
   "match" : ["dragon"],
   "pre" : [["token", "orderstatus", "chooseshield"]],
   "post": [["settoken", "orderstatus", "buyredshield"]],
-  "msg" : ["The dragon shield is both a solid piece of defense equipment and also offers protection against fire. I can make you one with a red dragon scale plus 100 platinum to cover my expenses. Would you like me to make you an dragon shield?"]
+  "msg" : ["The dragon shield is both a solid piece of defense equipment and also offers protection against fire. I can make you one with a red dragon scale plus 100 platinum to cover my expenses. Would you like me to make you a dragon shield?"]
   },{
   "match" : ["dragon shield"],
   "pre" : [["token", "orderstatus", "choosegoods", "interest"]],
   "post": [["settoken", "orderstatus", "buyredshield"]],
-  "msg" : ["The dragon shield is both a solid piece of defense equipment and also offers protection against fire. I can make you one with a red dragon scale plus 100 platinum to cover my expenses. Would you like me to make you an dragon shield?"]
+  "msg" : ["The dragon shield is both a solid piece of defense equipment and also offers protection against fire. I can make you one with a red dragon scale plus 100 platinum to cover my expenses. Would you like me to make you a dragon shield?"]
   },{
   "match" : ["eyeshield", "eye"],
   "pre" : [["token", "orderstatus", "choosegoods", "chooseshield", "interest"]],
@@ -154,7 +154,7 @@
   "match" : ["shield"],
   "pre" : [["token", "orderstatus", "choosegoods", "interest"]],
   "post": [["settoken", "orderstatus", "chooseshield"]],
-  "msg" : ["Is it an eyeshield or a dragon shield that you interested in?"]
+  "msg" : ["Is it an eyeshield or a dragon shield that you are interested in?"]
   },{
   "match" : ["*"],
   "pre" : [["token", "orderstatus", "chooseshield"]],
@@ -179,7 +179,7 @@
   "match" : ["materials", "ingredients"],
   "pre" : [["token", "orderstatus", "interest", "choosegoods"]],
   "post": [["settoken", "orderstatus", "choosegoods"]],
-  "msg" : ["In order to make an eyeshield, I will need a beholder's eye, to make a dragon shield, I will need the scale of a red dragon, and in order to make a dragon mail, I will need 5 scales from the species of dragon you want me to make the mail from.?"]
+  "msg" : ["In order to make an eyeshield, I will need a beholder's eye, to make a dragon shield, I will need the scale of a red dragon, and in order to make a dragon mail, I will need 5 scales from the species of dragon you want me to make the mail from."]
   },{
 
 
