@@ -8,7 +8,7 @@ enter_x 2
 enter_y 2
 msg
 Created:  2000-06-05
-Modified: 2021-09-21 Nicolas Weeger
+Modified: 2026-12-29 Rick Tanner
 endmsg
 maplore
 @quest scorn/ScornHero
@@ -126,13 +126,6 @@ arch grass_only
 x 1
 end
 arch grass_only
-x 1
-y 1
-end
-arch exit
-slaying /world/world_102_115
-hp 1
-sp 14
 x 1
 y 1
 end
@@ -2685,6 +2678,14 @@ arch grass_only
 x 14
 end
 arch grass_only
+x 14
+y 1
+end
+arch archway_tree
+name Return to the sea shore
+slaying /world/world_102_115
+hp 1
+sp 14
 x 14
 y 1
 end
