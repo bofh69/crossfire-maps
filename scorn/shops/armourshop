@@ -11,7 +11,7 @@ enter_x 5
 enter_y 19
 msg
 Created:  1993-10-15
-Modified: 2026-01-21 Rick Tanner
+Modified: 2026-12-29 Rick Tanner
 endmsg
 outdoor 1
 end
@@ -1713,6 +1713,42 @@ x 12
 y 3
 end
 arch shop_empty
+x 12
+y 4
+end
+arch sign
+msg
+CUSTOM ARMOR - MADE TO ORDER
+
+Bring the smith your materials and his fee:
+
+Eyeshield (resist magic)
+ * 1 beholdereye, 50 platinum
+Dragon shield (resist fire)
+ * 1 red dragon scale, 100 platinum
+Red dragon mail (resist fire)
+ * 5 red dragon scales, 200 platinum
+Green dragon mail (resist cold)
+ * 5 green dragon scales, 200 platinum
+Blue dragon mail (resist lightning)
+ * 5 blue dragon scales, 200 platinum
+
+TO ORDER
+1. Take your materials out of any sack or container, and keep your coins on you  or in an open pouch.
+2. Stand near the smith and say: hello
+3. Say: yes
+4. Say: eyeshield, dragon shield, or mail
+    For mail, then say: red, green, or blue
+5. Say: yes
+   He takes payment and starts work.
+
+TO COLLECT
+Come back in about a day.
+Say: hello
+Then say: yes
+
+One order at a time, please.
+endmsg
 x 12
 y 4
 end
