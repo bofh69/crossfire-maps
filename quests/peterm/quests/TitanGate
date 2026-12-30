@@ -8,7 +8,7 @@ enter_x 6
 enter_y 1
 msg
 Created: 2000-02-12
-Modified: 2023-06-11 Rick Tanner
+Modified: 2026-12-30 Rick Tanner
 endmsg
 maplore
 @quest scorn/ScornHero
@@ -545,7 +545,7 @@ hp 1
 x 6
 y 6
 arch event_trigger
-name scorn/TitanCrown 30-90 1
+name scorn/TitanCrown 50-90 1
 title Python
 slaying python/quests/QuestTriggerConnect.py
 end
@@ -683,7 +683,7 @@ hp 1
 x 7
 y 6
 arch event_trigger
-name scorn/TitanCrown 30-90 1
+name scorn/TitanCrown 50-90 1
 title Python
 slaying python/quests/QuestTriggerConnect.py
 end
