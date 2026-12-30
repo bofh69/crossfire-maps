@@ -30,14 +30,14 @@
                  ]
    },
    { "match"   : ["ransom"],
-     "pre"     : ["quest", "scorn/Aristocracy", "10-60"],
+     "pre"     : [["quest", "scorn/Aristocracy", "10-60"]],
      "post"    : [],
      "msg"     : ["I'm surprised they haven't mentioned anything to you yet, seeing how you keep wandering into the castle looking for quests to do. Ah well, I'm sure they'll have you do their dirty work soon enough. The Royal Court is clamping down on *all* dragons, regardless of affiliation, as a result of the situation."],
      "replies" : [["reason", "Surely they're open to reason?", "5"]
                  ]
    },
    { "match"   : ["ransom"],
-     "pre"     : ["quest", "scorn/Aristocracy", "70-90"],
+     "pre"     : [["quest", "scorn/Aristocracy", "70-90"]],
      "post"    : [],
      "msg"     : ["Well, not anymore. I hear some hero went and stole an artifact from the group of dragons making the ransom in order to give my father some leverage. Hasn't caused the Royal Court to be any less absolutist about dragons, though."],
      "replies" : [["reason", "Surely they're open to reason?", "5"]
