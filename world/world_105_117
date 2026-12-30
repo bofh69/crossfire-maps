@@ -9,7 +9,7 @@ enter_x 1
 enter_y 1
 msg
 Created:  2001-12-18 Mark Wedel
-Modified: 2026-08-11 Rick Tanner
+Modified: 2026-12-29 Rick Tanner
 endmsg
 outdoor 1
 tile_path_1 world_105_116
@@ -8658,7 +8658,7 @@ x 33
 y 48
 elevation 5133
 end
-arch mountain
+arch hills
 x 33
 y 49
 elevation 7234
@@ -9155,7 +9155,7 @@ x 35
 y 48
 elevation 3413
 end
-arch mountain
+arch hills
 x 35
 y 49
 elevation 5491
