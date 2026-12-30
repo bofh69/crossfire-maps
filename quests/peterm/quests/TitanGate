@@ -558,6 +558,16 @@ arch dungeon_floor
 x 6
 y 8
 end
+arch check_floor
+hp 1
+x 6
+y 8
+arch event_trigger
+name scorn/TitanCrown 0-100 1
+title Python
+slaying python/quests/QuestTriggerConnect.py
+end
+end
 arch dungeon_floor
 x 6
 y 9
@@ -695,6 +705,16 @@ end
 arch dungeon_floor
 x 7
 y 8
+end
+arch check_floor
+hp 1
+x 7
+y 8
+arch event_trigger
+name scorn/TitanCrown 0-100 1
+title Python
+slaying python/quests/QuestTriggerConnect.py
+end
 end
 arch dungeon_floor
 x 7
