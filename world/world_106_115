@@ -9,7 +9,7 @@ enter_x 1
 enter_y 1
 msg
 Created:  2001-12-18 Mark Wedel
-Modified: 2026-12-29 Rick Tanner
+Modified: 2026-12-30 Rick Tanner
 endmsg
 outdoor 1
 tile_path_1 world_106_114
@@ -2440,8 +2440,9 @@ floorstyle stones2
 wallstyle earthen
 exitstyle sstair
 monsterstyle humanoid
+difficulty 8
 dungeon_level 8
-dungeon_depth 3
+dungeon_depth 12
 orientation 1
 final_map /quests/peterm/quests/ogre_chief
 endmsg
