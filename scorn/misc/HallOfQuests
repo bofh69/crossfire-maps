@@ -8,7 +8,7 @@ enter_x 20
 enter_y 7
 msg
 Created:  2000-06-05 peterm
-Modified: 2022-07-31 Rick Tanner
+Modified: 2026-12-30 Rick Tanner
 endmsg
 maplore
 @def scorn/ScornHero
@@ -843,7 +843,7 @@ x 11
 y 1
 end
 arch sign
-name Marqiuses of the realm
+name Earls of the realm
 x 11
 y 1
 arch event_apply
@@ -1197,7 +1197,7 @@ x 15
 y 13
 end
 arch sign
-name Earls of the realm
+name Marquises of the realm
 x 15
 y 13
 arch event_apply
