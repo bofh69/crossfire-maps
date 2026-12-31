@@ -8,7 +8,7 @@ enter_x 10
 enter_y 13
 msg
 Created:  1997-04-27
-Modified: 2022-07-28 Rick Tanner
+Modified: 2026-12-31 Rick Tanner
 endmsg
 reset_group scorn_scorn-castle
 end
@@ -1101,6 +1101,10 @@ arch grass
 x 8
 y 3
 end
+arch dungeon_magic
+x 8
+y 4
+end
 arch woodfloor2
 x 8
 y 4
@@ -1109,6 +1113,10 @@ arch stwall_3_3
 x 8
 y 4
 end
+arch dungeon_magic
+x 8
+y 5
+end
 arch woodfloor2
 x 8
 y 5
@@ -1116,6 +1124,10 @@ end
 arch stwall_2_1_1
 x 8
 y 5
+end
+arch dungeon_magic
+x 8
+y 6
 end
 arch woodfloor2
 x 8
@@ -1125,6 +1137,10 @@ arch stwall_2_1_1
 x 8
 y 6
 end
+arch dungeon_magic
+x 8
+y 7
+end
 arch woodfloor2
 x 8
 y 7
@@ -1132,6 +1148,10 @@ end
 arch stwall_2_1_1
 x 8
 y 7
+end
+arch dungeon_magic
+x 8
+y 8
 end
 arch woodfloor2
 x 8
@@ -1141,6 +1161,10 @@ arch stwall_2_1_1
 x 8
 y 8
 end
+arch dungeon_magic
+x 8
+y 9
+end
 arch woodfloor2
 x 8
 y 9
@@ -1148,6 +1172,10 @@ end
 arch stwall_2_1_1
 x 8
 y 9
+end
+arch dungeon_magic
+x 8
+y 10
 end
 arch woodfloor2
 x 8
@@ -1248,6 +1276,10 @@ arch grass
 x 9
 y 3
 end
+arch dungeon_magic
+x 9
+y 4
+end
 arch woodfloor2
 x 9
 y 4
@@ -1256,6 +1288,10 @@ arch stwall_2_1_2
 x 9
 y 4
 end
+arch dungeon_magic
+x 9
+y 5
+end
 arch woodfloor2
 x 9
 y 5
@@ -1263,6 +1299,10 @@ end
 arch knight
 x 9
 y 5
+end
+arch dungeon_magic
+x 9
+y 6
 end
 arch woodfloor2
 x 9
@@ -1272,6 +1312,10 @@ arch knight
 x 9
 y 6
 end
+arch dungeon_magic
+x 9
+y 7
+end
 arch woodfloor2
 x 9
 y 7
@@ -1279,6 +1323,10 @@ end
 arch knight
 x 9
 y 7
+end
+arch dungeon_magic
+x 9
+y 8
 end
 arch woodfloor2
 x 9
@@ -1288,6 +1336,10 @@ arch knight
 x 9
 y 8
 end
+arch dungeon_magic
+x 9
+y 9
+end
 arch woodfloor2
 x 9
 y 9
@@ -1295,6 +1347,10 @@ end
 arch knight
 x 9
 y 9
+end
+arch dungeon_magic
+x 9
+y 10
 end
 arch woodfloor2
 x 9
@@ -1407,6 +1463,10 @@ arch grass
 x 10
 y 3
 end
+arch dungeon_magic
+x 10
+y 4
+end
 arch woodfloor2
 x 10
 y 4
@@ -1414,6 +1474,10 @@ end
 arch stwall_2_1_2
 x 10
 y 4
+end
+arch dungeon_magic
+x 10
+y 5
 end
 arch woodfloor2
 x 10
@@ -1423,21 +1487,50 @@ arch brazier
 x 10
 y 5
 end
-arch woodfloor2
+arch dungeon_magic
 x 10
 y 6
 end
 arch woodfloor2
 x 10
+y 6
+end
+arch dungeon_magic
+x 10
 y 7
 end
 arch woodfloor2
+x 10
+y 7
+end
+arch dungeon_magic
 x 10
 y 8
 end
 arch woodfloor2
 x 10
+y 8
+end
+arch check_floor
+hp 1
+x 10
+y 8
+arch event_trigger
+title Python
+slaying python/maps/scorn/castle_write.py
+end
+end
+arch dungeon_magic
+x 10
 y 9
+end
+arch woodfloor2
+x 10
+y 9
+end
+arch dungeon_magic
+x 10
+y 10
 end
 arch woodfloor2
 x 10
@@ -1557,6 +1650,10 @@ arch grass
 x 11
 y 3
 end
+arch dungeon_magic
+x 11
+y 4
+end
 arch woodfloor2
 x 11
 y 4
@@ -1564,6 +1661,10 @@ end
 arch stwall_2_1_2
 x 11
 y 4
+end
+arch dungeon_magic
+x 11
+y 5
 end
 arch woodfloor2
 x 11
@@ -1608,17 +1709,42 @@ arch npc_dialog
 name scorn/misc/king.msg
 end
 end
-arch woodfloor2
+arch dungeon_magic
 x 11
 y 6
 end
 arch woodfloor2
 x 11
+y 6
+end
+arch dungeon_magic
+x 11
 y 7
 end
 arch woodfloor2
 x 11
+y 7
+end
+arch dungeon_magic
+x 11
 y 8
+end
+arch woodfloor2
+x 11
+y 8
+end
+arch check_floor
+hp 1
+x 11
+y 8
+arch event_trigger
+title Python
+slaying python/maps/scorn/castle_write.py
+end
+end
+arch dungeon_magic
+x 11
+y 9
 end
 arch woodfloor2
 x 11
@@ -1633,6 +1759,10 @@ name scorn/Aristocracy 60-90 99
 title Python
 slaying python/quests/QuestTriggerConnect.py
 end
+end
+arch dungeon_magic
+x 11
+y 10
 end
 arch woodfloor2
 x 11
@@ -1729,6 +1859,10 @@ arch grass
 x 12
 y 3
 end
+arch dungeon_magic
+x 12
+y 4
+end
 arch woodfloor2
 x 12
 y 4
@@ -1736,6 +1870,10 @@ end
 arch stwall_2_1_2
 x 12
 y 4
+end
+arch dungeon_magic
+x 12
+y 5
 end
 arch woodfloor2
 x 12
@@ -1751,17 +1889,42 @@ x 12
 y 5
 level 120
 end
-arch woodfloor2
+arch dungeon_magic
 x 12
 y 6
 end
 arch woodfloor2
 x 12
+y 6
+end
+arch dungeon_magic
+x 12
 y 7
 end
 arch woodfloor2
 x 12
+y 7
+end
+arch dungeon_magic
+x 12
 y 8
+end
+arch woodfloor2
+x 12
+y 8
+end
+arch check_floor
+hp 1
+x 12
+y 8
+arch event_trigger
+title Python
+slaying python/maps/scorn/castle_write.py
+end
+end
+arch dungeon_magic
+x 12
+y 9
 end
 arch woodfloor2
 x 12
@@ -1776,6 +1939,10 @@ name scorn/Aristocracy 60-90 99
 title Python
 slaying python/quests/QuestTriggerConnect.py
 end
+end
+arch dungeon_magic
+x 12
+y 10
 end
 arch woodfloor2
 x 12
@@ -1872,6 +2039,10 @@ arch grass
 x 13
 y 3
 end
+arch dungeon_magic
+x 13
+y 4
+end
 arch woodfloor2
 x 13
 y 4
@@ -1879,6 +2050,10 @@ end
 arch stwall_2_1_2
 x 13
 y 4
+end
+arch dungeon_magic
+x 13
+y 5
 end
 arch woodfloor2
 x 13
@@ -1888,21 +2063,57 @@ arch brazier
 x 13
 y 5
 end
-arch woodfloor2
+arch dungeon_magic
 x 13
 y 6
 end
 arch woodfloor2
 x 13
+y 6
+end
+arch dungeon_magic
+x 13
 y 7
 end
 arch woodfloor2
+x 13
+y 7
+end
+arch dungeon_magic
 x 13
 y 8
 end
 arch woodfloor2
 x 13
+y 8
+end
+arch check_floor
+hp 1
+x 13
+y 8
+arch event_trigger
+title Python
+slaying python/maps/scorn/castle_write.py
+end
+end
+arch dungeon_magic
+x 13
 y 9
+end
+arch woodfloor2
+x 13
+y 9
+end
+arch sage
+name castle scribe
+x 13
+y 9
+type 0
+stand_still 1
+end
+arch dungeon_magic
+x 13
+y 10
 end
 arch woodfloor2
 x 13
@@ -2022,6 +2233,10 @@ arch grass
 x 14
 y 3
 end
+arch dungeon_magic
+x 14
+y 4
+end
 arch woodfloor2
 x 14
 y 4
@@ -2030,6 +2245,10 @@ arch stwall_2_1_2
 x 14
 y 4
 end
+arch dungeon_magic
+x 14
+y 5
+end
 arch woodfloor2
 x 14
 y 5
@@ -2037,6 +2256,10 @@ end
 arch knight
 x 14
 y 5
+end
+arch dungeon_magic
+x 14
+y 6
 end
 arch woodfloor2
 x 14
@@ -2046,6 +2269,10 @@ arch knight
 x 14
 y 6
 end
+arch dungeon_magic
+x 14
+y 7
+end
 arch woodfloor2
 x 14
 y 7
@@ -2053,6 +2280,10 @@ end
 arch knight
 x 14
 y 7
+end
+arch dungeon_magic
+x 14
+y 8
 end
 arch woodfloor2
 x 14
@@ -2062,6 +2293,10 @@ arch knight
 x 14
 y 8
 end
+arch dungeon_magic
+x 14
+y 9
+end
 arch woodfloor2
 x 14
 y 9
@@ -2069,6 +2304,10 @@ end
 arch knight
 x 14
 y 9
+end
+arch dungeon_magic
+x 14
+y 10
 end
 arch woodfloor2
 x 14
@@ -2181,6 +2420,10 @@ arch grass
 x 15
 y 3
 end
+arch dungeon_magic
+x 15
+y 4
+end
 arch woodfloor2
 x 15
 y 4
@@ -2189,6 +2432,10 @@ arch stwall_3_3
 x 15
 y 4
 end
+arch dungeon_magic
+x 15
+y 5
+end
 arch woodfloor2
 x 15
 y 5
@@ -2196,6 +2443,10 @@ end
 arch stwall_2_1_1
 x 15
 y 5
+end
+arch dungeon_magic
+x 15
+y 6
 end
 arch woodfloor2
 x 15
@@ -2205,6 +2456,10 @@ arch stwall_2_1_1
 x 15
 y 6
 end
+arch dungeon_magic
+x 15
+y 7
+end
 arch woodfloor2
 x 15
 y 7
@@ -2212,6 +2467,10 @@ end
 arch stwall_2_1_1
 x 15
 y 7
+end
+arch dungeon_magic
+x 15
+y 8
 end
 arch woodfloor2
 x 15
@@ -2221,6 +2480,10 @@ arch stwall_2_1_1
 x 15
 y 8
 end
+arch dungeon_magic
+x 15
+y 9
+end
 arch woodfloor2
 x 15
 y 9
@@ -2228,6 +2491,10 @@ end
 arch stwall_2_1_1
 x 15
 y 9
+end
+arch dungeon_magic
+x 15
+y 10
 end
 arch woodfloor2
 x 15

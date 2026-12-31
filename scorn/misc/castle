@@ -8,7 +8,7 @@ enter_x 11
 enter_y 20
 msg
 Created:  1997-04-27
-Modified: 2025-12-10 Rick Tanner
+Modified: 2026-12-31 Rick Tanner
 endmsg
 maplore
 @quest wolfsburg/Lursendis
@@ -844,6 +844,10 @@ arch stwall_2_2_3
 x 6
 y 3
 end
+arch dungeon_magic
+x 6
+y 4
+end
 arch stonefloor2
 x 6
 y 4
@@ -852,6 +856,10 @@ arch stwall_3_2
 x 6
 y 4
 end
+arch dungeon_magic
+x 6
+y 5
+end
 arch stonefloor2
 x 6
 y 5
@@ -859,6 +867,10 @@ end
 arch stwall_2_1_1
 x 6
 y 5
+end
+arch dungeon_magic
+x 6
+y 6
 end
 arch stonefloor2
 x 6
@@ -868,6 +880,10 @@ arch stwall_2_1_1
 x 6
 y 6
 end
+arch dungeon_magic
+x 6
+y 7
+end
 arch stonefloor2
 x 6
 y 7
@@ -875,6 +891,10 @@ end
 arch stwall_2_1_1
 x 6
 y 7
+end
+arch dungeon_magic
+x 6
+y 8
 end
 arch stonefloor2
 x 6
@@ -884,6 +904,10 @@ arch stwall_2_1_1
 x 6
 y 8
 end
+arch dungeon_magic
+x 6
+y 9
+end
 arch stonefloor2
 x 6
 y 9
@@ -891,6 +915,10 @@ end
 arch stwall_2_1_1
 x 6
 y 9
+end
+arch dungeon_magic
+x 6
+y 10
 end
 arch stonefloor2
 x 6
@@ -1007,6 +1035,10 @@ arch grass
 x 7
 y 3
 end
+arch dungeon_magic
+x 7
+y 4
+end
 arch stonefloor2
 x 7
 y 4
@@ -1014,6 +1046,10 @@ end
 arch stwall_2_1_2
 x 7
 y 4
+end
+arch dungeon_magic
+x 7
+y 5
 end
 arch cobblestones2
 x 7
@@ -1023,6 +1059,10 @@ arch statue
 x 7
 y 5
 end
+arch dungeon_magic
+x 7
+y 6
+end
 arch cobblestones2
 x 7
 y 6
@@ -1031,17 +1071,33 @@ arch knight
 x 7
 y 6
 end
-arch cobblestones2
+arch dungeon_magic
 x 7
 y 7
 end
 arch cobblestones2
 x 7
+y 7
+end
+arch dungeon_magic
+x 7
 y 8
 end
 arch cobblestones2
 x 7
+y 8
+end
+arch dungeon_magic
+x 7
 y 9
+end
+arch cobblestones2
+x 7
+y 9
+end
+arch dungeon_magic
+x 7
+y 10
 end
 arch stonefloor2
 x 7
@@ -1142,6 +1198,10 @@ arch grass
 x 8
 y 3
 end
+arch dungeon_magic
+x 8
+y 4
+end
 arch stonefloor2
 x 8
 y 4
@@ -1149,6 +1209,10 @@ end
 arch stwall_2_1_2
 x 8
 y 4
+end
+arch dungeon_magic
+x 8
+y 5
 end
 arch cobblestones2
 x 8
@@ -1158,6 +1222,10 @@ arch brazier
 x 8
 y 5
 end
+arch dungeon_magic
+x 8
+y 6
+end
 arch cobblestones2
 x 8
 y 6
@@ -1166,17 +1234,33 @@ arch knight
 x 8
 y 6
 end
-arch cobblestones2
+arch dungeon_magic
 x 8
 y 7
 end
 arch cobblestones2
 x 8
+y 7
+end
+arch dungeon_magic
+x 8
 y 8
 end
 arch cobblestones2
 x 8
+y 8
+end
+arch dungeon_magic
+x 8
 y 9
+end
+arch cobblestones2
+x 8
+y 9
+end
+arch dungeon_magic
+x 8
+y 10
 end
 arch stonefloor2
 x 8
@@ -1282,6 +1366,10 @@ arch grass
 x 9
 y 3
 end
+arch dungeon_magic
+x 9
+y 4
+end
 arch stonefloor2
 x 9
 y 4
@@ -1290,6 +1378,10 @@ arch stwall_2_1_2
 x 9
 y 4
 end
+arch dungeon_magic
+x 9
+y 5
+end
 arch cobblestones2
 x 9
 y 5
@@ -1298,6 +1390,10 @@ arch knight
 x 9
 y 5
 end
+arch dungeon_magic
+x 9
+y 6
+end
 arch cobblestones2
 x 9
 y 6
@@ -1305,10 +1401,18 @@ end
 arch knight
 x 9
 y 6
+end
+arch dungeon_magic
+x 9
+y 7
 end
 arch cobblestones2
 x 9
 y 7
+end
+arch dungeon_magic
+x 9
+y 8
 end
 arch cobblestones2
 x 9
@@ -1318,9 +1422,17 @@ arch statue
 x 9
 y 8
 end
+arch dungeon_magic
+x 9
+y 9
+end
 arch cobblestones2
 x 9
 y 9
+end
+arch dungeon_magic
+x 9
+y 10
 end
 arch stonefloor2
 x 9
@@ -1433,6 +1545,10 @@ arch grass
 x 10
 y 3
 end
+arch dungeon_magic
+x 10
+y 4
+end
 arch stonefloor2
 x 10
 y 4
@@ -1441,21 +1557,41 @@ arch stwall_2_1_2
 x 10
 y 4
 end
-arch cobblestones2
+arch dungeon_magic
 x 10
 y 5
 end
 arch cobblestones2
 x 10
+y 5
+end
+arch dungeon_magic
+x 10
 y 6
 end
 arch cobblestones2
+x 10
+y 6
+end
+arch dungeon_magic
 x 10
 y 7
 end
 arch cobblestones2
 x 10
+y 7
+end
+arch dungeon_magic
+x 10
 y 8
+end
+arch cobblestones2
+x 10
+y 8
+end
+arch dungeon_magic
+x 10
+y 9
 end
 arch cobblestones2
 x 10
@@ -1464,6 +1600,10 @@ end
 arch knight
 x 10
 y 9
+end
+arch dungeon_magic
+x 10
+y 10
 end
 arch stonefloor2
 x 10
@@ -1610,6 +1750,10 @@ arch grass
 x 11
 y 3
 end
+arch dungeon_magic
+x 11
+y 4
+end
 arch stonefloor2
 x 11
 y 4
@@ -1617,6 +1761,10 @@ end
 arch stwall_2_1_2
 x 11
 y 4
+end
+arch dungeon_magic
+x 11
+y 5
 end
 arch cobblestones2
 x 11
@@ -1629,25 +1777,54 @@ endmsg
 x 11
 y 5
 end
-arch cobblestones2
+arch dungeon_magic
 x 11
 y 6
 end
 arch cobblestones2
 x 11
+y 6
+end
+arch dungeon_magic
+x 11
 y 7
 end
 arch cobblestones2
+x 11
+y 7
+end
+arch dungeon_magic
 x 11
 y 8
 end
 arch cobblestones2
 x 11
+y 8
+end
+arch dungeon_magic
+x 11
 y 9
 end
 arch cobblestones2
 x 11
+y 9
+end
+arch dungeon_magic
+x 11
 y 10
+end
+arch cobblestones2
+x 11
+y 10
+end
+arch check_floor
+hp 1
+x 11
+y 10
+arch event_trigger
+title Python
+slaying python/maps/scorn/castle_write.py
+end
 end
 arch cobblestones2
 x 11
@@ -1797,6 +1974,10 @@ arch grass
 x 12
 y 3
 end
+arch dungeon_magic
+x 12
+y 4
+end
 arch stonefloor2
 x 12
 y 4
@@ -1804,6 +1985,10 @@ end
 arch stwall_2_1_2
 x 12
 y 4
+end
+arch dungeon_magic
+x 12
+y 5
 end
 arch cobblestones2
 x 12
@@ -1886,9 +2071,9 @@ end
 arch carton_box_1
 name balm of return home
 arch balm_generic
+artifact return home
 nrof 3
 identified 1
-artifact return home
 end
 end
 end
@@ -1896,25 +2081,54 @@ arch npc_dialog
 name scorn/misc/magistrate.msg
 end
 end
-arch cobblestones2
+arch dungeon_magic
 x 12
 y 6
 end
 arch cobblestones2
 x 12
+y 6
+end
+arch dungeon_magic
+x 12
 y 7
 end
 arch cobblestones2
+x 12
+y 7
+end
+arch dungeon_magic
 x 12
 y 8
 end
 arch cobblestones2
 x 12
+y 8
+end
+arch dungeon_magic
+x 12
 y 9
 end
 arch cobblestones2
 x 12
+y 9
+end
+arch dungeon_magic
+x 12
 y 10
+end
+arch cobblestones2
+x 12
+y 10
+end
+arch check_floor
+hp 1
+x 12
+y 10
+arch event_trigger
+title Python
+slaying python/maps/scorn/castle_write.py
+end
 end
 arch cobblestones2
 x 12
@@ -2068,6 +2282,10 @@ arch grass
 x 13
 y 3
 end
+arch dungeon_magic
+x 13
+y 4
+end
 arch stonefloor2
 x 13
 y 4
@@ -2076,21 +2294,41 @@ arch stwall_2_1_2
 x 13
 y 4
 end
-arch cobblestones2
+arch dungeon_magic
 x 13
 y 5
 end
 arch cobblestones2
 x 13
+y 5
+end
+arch dungeon_magic
+x 13
 y 6
 end
 arch cobblestones2
+x 13
+y 6
+end
+arch dungeon_magic
 x 13
 y 7
 end
 arch cobblestones2
 x 13
+y 7
+end
+arch dungeon_magic
+x 13
 y 8
+end
+arch cobblestones2
+x 13
+y 8
+end
+arch dungeon_magic
+x 13
+y 9
 end
 arch cobblestones2
 x 13
@@ -2099,6 +2337,10 @@ end
 arch knight
 x 13
 y 9
+end
+arch dungeon_magic
+x 13
+y 10
 end
 arch stonefloor2
 x 13
@@ -2243,6 +2485,10 @@ arch grass
 x 14
 y 3
 end
+arch dungeon_magic
+x 14
+y 4
+end
 arch stonefloor2
 x 14
 y 4
@@ -2251,6 +2497,10 @@ arch stwall_2_1_2
 x 14
 y 4
 end
+arch dungeon_magic
+x 14
+y 5
+end
 arch cobblestones2
 x 14
 y 5
@@ -2259,6 +2509,10 @@ arch knight
 x 14
 y 5
 end
+arch dungeon_magic
+x 14
+y 6
+end
 arch cobblestones2
 x 14
 y 6
@@ -2266,10 +2520,18 @@ end
 arch knight
 x 14
 y 6
+end
+arch dungeon_magic
+x 14
+y 7
 end
 arch cobblestones2
 x 14
 y 7
+end
+arch dungeon_magic
+x 14
+y 8
 end
 arch cobblestones2
 x 14
@@ -2279,9 +2541,17 @@ arch statue
 x 14
 y 8
 end
+arch dungeon_magic
+x 14
+y 9
+end
 arch cobblestones2
 x 14
 y 9
+end
+arch dungeon_magic
+x 14
+y 10
 end
 arch stonefloor2
 x 14
@@ -2394,6 +2664,10 @@ arch grass
 x 15
 y 3
 end
+arch dungeon_magic
+x 15
+y 4
+end
 arch stonefloor2
 x 15
 y 4
@@ -2401,6 +2675,10 @@ end
 arch stwall_2_1_2
 x 15
 y 4
+end
+arch dungeon_magic
+x 15
+y 5
 end
 arch cobblestones2
 x 15
@@ -2410,6 +2688,10 @@ arch brazier
 x 15
 y 5
 end
+arch dungeon_magic
+x 15
+y 6
+end
 arch cobblestones2
 x 15
 y 6
@@ -2418,17 +2700,33 @@ arch knight
 x 15
 y 6
 end
-arch cobblestones2
+arch dungeon_magic
 x 15
 y 7
 end
 arch cobblestones2
 x 15
+y 7
+end
+arch dungeon_magic
+x 15
 y 8
 end
 arch cobblestones2
 x 15
+y 8
+end
+arch dungeon_magic
+x 15
 y 9
+end
+arch cobblestones2
+x 15
+y 9
+end
+arch dungeon_magic
+x 15
+y 10
 end
 arch stonefloor2
 x 15
@@ -2534,6 +2832,10 @@ arch grass
 x 16
 y 3
 end
+arch dungeon_magic
+x 16
+y 4
+end
 arch stonefloor2
 x 16
 y 4
@@ -2541,6 +2843,10 @@ end
 arch stwall_2_1_2
 x 16
 y 4
+end
+arch dungeon_magic
+x 16
+y 5
 end
 arch cobblestones2
 x 16
@@ -2550,6 +2856,10 @@ arch statue
 x 16
 y 5
 end
+arch dungeon_magic
+x 16
+y 6
+end
 arch cobblestones2
 x 16
 y 6
@@ -2558,17 +2868,33 @@ arch knight
 x 16
 y 6
 end
-arch cobblestones2
+arch dungeon_magic
 x 16
 y 7
 end
 arch cobblestones2
 x 16
+y 7
+end
+arch dungeon_magic
+x 16
 y 8
 end
 arch cobblestones2
 x 16
+y 8
+end
+arch dungeon_magic
+x 16
 y 9
+end
+arch cobblestones2
+x 16
+y 9
+end
+arch dungeon_magic
+x 16
+y 10
 end
 arch stonefloor2
 x 16
@@ -2673,6 +2999,10 @@ arch stwall_2_2_2
 x 17
 y 3
 end
+arch dungeon_magic
+x 17
+y 4
+end
 arch stonefloor2
 x 17
 y 4
@@ -2681,6 +3011,10 @@ arch stwall_3_4
 x 17
 y 4
 end
+arch dungeon_magic
+x 17
+y 5
+end
 arch stonefloor2
 x 17
 y 5
@@ -2688,6 +3022,10 @@ end
 arch stwall_2_1_1
 x 17
 y 5
+end
+arch dungeon_magic
+x 17
+y 6
 end
 arch stonefloor2
 x 17
@@ -2697,6 +3035,10 @@ arch stwall_2_1_1
 x 17
 y 6
 end
+arch dungeon_magic
+x 17
+y 7
+end
 arch stonefloor2
 x 17
 y 7
@@ -2704,6 +3046,10 @@ end
 arch stwall_2_1_1
 x 17
 y 7
+end
+arch dungeon_magic
+x 17
+y 8
 end
 arch stonefloor2
 x 17
@@ -2713,6 +3059,10 @@ arch stwall_2_1_1
 x 17
 y 8
 end
+arch dungeon_magic
+x 17
+y 9
+end
 arch stonefloor2
 x 17
 y 9
@@ -2720,6 +3070,10 @@ end
 arch stwall_2_1_1
 x 17
 y 9
+end
+arch dungeon_magic
+x 17
+y 10
 end
 arch stonefloor2
 x 17
