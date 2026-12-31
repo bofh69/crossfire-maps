@@ -35,4 +35,4 @@ if type(player) == Crossfire.Player:
     else:
         Crossfire.Log(Crossfire.LogDebug, "castle_write, updating player %s, old state %s, new state %d" %(player.Name, lastrecord['rank'], currentstep))
         nobledata.put_record(currentrecord)
-        player.Message("The castle sage scribbles as you walk past")
+        player.Message("The castle sage scribbles as you walk past.")
