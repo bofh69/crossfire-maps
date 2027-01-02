@@ -2018,7 +2018,6 @@ arch charwoman
 name housekeeper
 x 12
 y 14
-carrying 500
 arch key
 nrof 5
 end
